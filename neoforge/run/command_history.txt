@@ -1,0 +1,50 @@
+/advancement grant @s only horror:seen
+/horror reset
+/horror spawn 25r
+/horror spawn 25
+/horror peek
+/locate structure minecraft:village_plains
+/tp @s 368 ~ -272
+/time set midnighti
+/time set midnight
+/horror window
+/horror phase 3
+/horror spawn 25
+/time set midnight
+/horror sleep
+/time set midnight
+/horror sleep
+/horror spawn 40
+/horror phase
+/horror status
+/horror spawn 40
+/horror reset
+/horror spawn 25
+/horror phase 2
+/horror phase 3
+/horror spawn 25
+/tp @s ~ -90 ~
+/horror reset
+/horror phase 1
+/horror wave
+/horror event blackout
+/horror spawn 14
+/horror event blackout
+/horror event calm
+/horror status
+/advancement grant @s everything
+/horror event blackout
+/locate structure minecraft:village_plains
+/tp @s -1024 ~ -752
+/horror spawn 40
+/give @s horror:amulet
+/horror phase 1
+/horror spawn 20
+/horror phase 2
+/horror phase 3
+/horror spawn 20
+/give @s horror:lantern
+/advancement grant @s only horror:night
+/advancement grant @s only horror:lantern
+/give @s horror:lantern
+/advancement grant Dev only horror:blackout

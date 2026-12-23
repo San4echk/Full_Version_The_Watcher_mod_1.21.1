@@ -1,0 +1,50 @@
+/horror ambience
+/horror sign
+/horror sign/
+/horror sign
+/
+/horror sign
+/give @s horror:amulet
+/horror phase 1
+/give @s horror:amulet
+/horror phase 1
+/horror spawn 20
+/give @s horror:amulet
+/horror phase 1
+/horror spawn 20
+/horror spawn 30
+/locate structure minecraft:village_plains
+/tp @s 1152 ~ -928
+/time set midnight
+/horror spawn 40
+/give @s horror:lantern
+/give @s horror:lantern[minecraft:damage=80]
+/give @s horror:lantern[minecraft:damage=150]
+/locate biome minecraft:plains
+/tp @s -56 128 -107
+/give @s horror:lantern
+/time set midnight
+/horror phase 3
+/horror spawn 20
+/tp @s -56 128 -107
+/give @s horror:lantern[minecraft:damage=80]
+/give @s horror:lantern[minecraft:damage=50]
+/give @s horror:lantern[minecraft:damage=150]
+/give @s horror:lantern[minecraft:damage=140]
+/advancement grant Player986 everything
+/advancement grant Player986 only horror:night
+/advancement grant @s only horror:night
+/advancement grant @s only horror:lantern
+/give @s horror:lantern
+/give @s horror:lantern[minecraft:damage=100]
+/give @s horror:lantern[minecraft:damage=140]
+/give @s horror:lantern[minecraft:damage=150]
+/give @s horror:amulet
+/give @s horror:lantern
+/advancement grant @s everything
+/horror reset
+/horror phase 3
+/horror spawn 20
+/time set midnight
+/horror event hunt
+/horror spawn 20

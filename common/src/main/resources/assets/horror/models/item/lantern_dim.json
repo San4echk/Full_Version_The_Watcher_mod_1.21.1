@@ -1,0 +1,7 @@
+{
+	"parent": "horror:item/lantern",
+	"textures": {
+		"0": "horror:item/lantern_dim",
+		"particle": "horror:item/lantern_dim"
+	}
+}

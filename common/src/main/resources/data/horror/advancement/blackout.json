@@ -1,0 +1,13 @@
+{
+  "parent": "horror:seen",
+  "display": {
+    "icon": { "id": "minecraft:soul_lantern" },
+    "title": { "translate": "advancement.horror.blackout.title" },
+    "description": { "translate": "advancement.horror.blackout.desc" },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "blackout": { "trigger": "minecraft:impossible" } },
+  "requirements": [["blackout"]]
+}

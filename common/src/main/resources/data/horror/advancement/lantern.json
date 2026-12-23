@@ -1,0 +1,13 @@
+{
+  "parent": "horror:seen",
+  "display": {
+    "icon": { "id": "horror:lantern" },
+    "title": { "translate": "advancement.horror.lantern.title" },
+    "description": { "translate": "advancement.horror.lantern.desc" },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "lantern": { "trigger": "minecraft:impossible" } },
+  "requirements": [["lantern"]]
+}

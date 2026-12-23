@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "GLG",
+    " A "
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "G": { "item": "minecraft:glowstone_dust" },
+    "L": { "item": "minecraft:lantern" }
+  },
+  "result": { "id": "horror:lantern", "count": 1 }
+}

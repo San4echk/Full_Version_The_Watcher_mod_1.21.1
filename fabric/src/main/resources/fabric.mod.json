@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "horror",
+  "version": "${version}",
+  "name": "Horror",
+  "description": "Something is watching you from the treeline. Don't look away. Contains jumpscares, sudden loud sounds and flashing screen effects.",
+  "authors": [
+    "StpdOdi"
+  ],
+  "license": "All Rights Reserved",
+  "icon": "assets/horror/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.Hello.horror.fabric.ExampleModFabric"
+    ],
+    "client": [
+      "com.Hello.horror.fabric.client.ExampleModFabricClient"
+    ]
+  },
+  "mixins": [
+    "horror.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "architectury": ">=13.0.11",
+    "fabric-api": "*",
+    "geckolib": ">=4.7"
+  }
+}

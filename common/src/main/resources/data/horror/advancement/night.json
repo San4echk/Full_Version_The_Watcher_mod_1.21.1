@@ -1,0 +1,13 @@
+{
+  "parent": "horror:seen",
+  "display": {
+    "icon": { "id": "minecraft:clock" },
+    "title": { "translate": "advancement.horror.night.title" },
+    "description": { "translate": "advancement.horror.night.desc" },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "night": { "trigger": "minecraft:impossible" } },
+  "requirements": [["night"]]
+}

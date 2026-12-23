@@ -1,0 +1,33 @@
+{
+  "entity.stalker.ambient": {
+    "sounds": [
+      "horror:entity/stalker/ambient1",
+      "horror:entity/stalker/ambient2"
+    ]
+  },
+  "entity.stalker.hurt": {
+    "sounds": [
+      "horror:entity/stalker/hurt"
+    ]
+  },
+  "entity.stalker.death": {
+    "sounds": [
+      "horror:entity/stalker/death"
+    ]
+  },
+  "entity.stalker.step": {
+    "sounds": [
+      "horror:entity/stalker/step"
+    ]
+  },
+  "entity.stalker.scream": {
+    "sounds": [
+      "horror:entity/stalker/scream"
+    ]
+  },
+  "entity.stalker.heartbeat": {
+    "sounds": [
+      "horror:entity/stalker/heartbeat"
+    ]
+  }
+}

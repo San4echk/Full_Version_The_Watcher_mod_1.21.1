@@ -1,0 +1,13 @@
+{
+  "parent": "horror:seen",
+  "display": {
+    "icon": { "id": "minecraft:glass_pane" },
+    "title": { "translate": "advancement.horror.window.title" },
+    "description": { "translate": "advancement.horror.window.desc" },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "window": { "trigger": "minecraft:impossible" } },
+  "requirements": [["window"]]
+}

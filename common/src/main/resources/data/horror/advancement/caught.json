@@ -1,0 +1,13 @@
+{
+  "parent": "horror:seen",
+  "display": {
+    "icon": { "id": "minecraft:skeleton_skull" },
+    "title": { "translate": "advancement.horror.caught.title" },
+    "description": { "translate": "advancement.horror.caught.desc" },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "caught": { "trigger": "minecraft:impossible" } },
+  "requirements": [["caught"]]
+}

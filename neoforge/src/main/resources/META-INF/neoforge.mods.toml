@@ -1,0 +1,45 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "horror"
+version = "${version}"
+displayName = "Horror"
+authors = "StpdOdi"
+description = '''
+Something is watching you from the treeline. Don't look away.
+Contains jumpscares, sudden loud sounds and flashing screen effects.
+'''
+logoFile = "assets/horror/icon.png"
+
+[[dependencies.horror]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.horror]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.horror]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.11,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.horror]]
+modId = "geckolib"
+type = "required"
+versionRange = "[4.7,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[mixins]]
+config = "horror.mixins.json"
