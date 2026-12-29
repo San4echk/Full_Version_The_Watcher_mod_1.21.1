@@ -10,3 +10,7 @@
 /neoforge/.gradle/
 /neoforge/build/
 /neoforge/build/classes/java/main/
+
+# Local Minecraft development runs
+/fabric/run/
+/neoforge/run/
